@@ -10,6 +10,7 @@ import userRoutes from './src/routes/userRoutes.js';
 import clinicRoutes from './src/routes/clinicRoutes.js'; 
 import appointmentRoutes from './src/routes/appointmentRoutes.js'; 
 // akram2 branch
+// Create Express app
 const app = express();
 
 //db connection
