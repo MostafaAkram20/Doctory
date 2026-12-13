@@ -8,7 +8,7 @@ import doctorRoutes from './src/routes/doctorRoutes.js';
 import doctorAuthRoutes from './src/routes/doctorAuthRoutes.js';
 import userRoutes from './src/routes/userRoutes.js'; 
 import clinicRoutes from './src/routes/clinicRoutes.js'; 
-import appointmentRoutes from './src/routes/appointmentRoutes.js';  // ← add
+import appointmentRoutes from './src/routes/appointmentRoutes.js'; 
 
 const app = express();
 
@@ -18,7 +18,7 @@ connectDB();
 // ─── Global Middleware ──────
 app.use(
   cors({
-    origin: process.env.FRONTEND_URL || 'http://localhost:4200',
+    origin: '*',
     credentials: true,
   })
 );
