@@ -11,7 +11,6 @@ import clinicRoutes from './src/routes/clinicRoutes.js';
 import appointmentRoutes from './src/routes/appointmentRoutes.js'; 
 // akram2 branch
 
-
 // add akram2 branch to branches
 // Create Express app
 const app = express();
