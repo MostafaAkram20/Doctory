@@ -18,7 +18,7 @@ connectDB();
 // ─── Global Middleware ──────
 app.use(
   cors({
-    origin: "*",
+    origin: '*',
     credentials: true,
   })
 );
